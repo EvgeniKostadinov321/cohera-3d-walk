@@ -1,0 +1,626 @@
+{
+ "S_SW_morning": {
+  "id": "S_SW_morning",
+  "season": "лято 21.06",
+  "time": "сутрин",
+  "when": "2026-06-21T07:54",
+  "rot": 56.0,
+  "orient": "SW",
+  "lamps": false,
+  "view": "day",
+  "secs": {
+   "p_living": 151,
+   "p_kitchen": 119
+  },
+  "az": 76.3,
+  "el": 20.3
+ },
+ "S_SW_noon": {
+  "id": "S_SW_noon",
+  "season": "лято 21.06",
+  "time": "обед",
+  "when": "2026-06-21T13:28",
+  "rot": 56.0,
+  "orient": "SW",
+  "lamps": false,
+  "view": "day",
+  "secs": {
+   "p_living": 136,
+   "p_kitchen": 131
+  },
+  "az": 180.1,
+  "el": 70.8
+ },
+ "S_SW_evening": {
+  "id": "S_SW_evening",
+  "season": "лято 21.06",
+  "time": "вечер",
+  "when": "2026-06-21T20:02",
+  "rot": 56.0,
+  "orient": "SW",
+  "lamps": false,
+  "view": "day",
+  "secs": {
+   "p_living": 118,
+   "p_kitchen": 112
+  },
+  "az": 293.0,
+  "el": 9.8
+ },
+ "S_SW_dusk": {
+  "id": "S_SW_dusk",
+  "season": "лято 21.06",
+  "time": "здрач",
+  "when": "2026-06-21T21:27",
+  "rot": 56.0,
+  "orient": "SW",
+  "lamps": true,
+  "view": "dusk",
+  "secs": {
+   "p_living": 118,
+   "p_kitchen": 115
+  },
+  "az": 307.1,
+  "el": -3.8
+ },
+ "E_SW_morning": {
+  "id": "E_SW_morning",
+  "season": "пролет/есен 21.03",
+  "time": "сутрин",
+  "when": "2026-03-21T08:36",
+  "rot": 56.0,
+  "orient": "SW",
+  "lamps": false,
+  "view": "day",
+  "secs": {
+   "p_living": 131,
+   "p_kitchen": 117
+  },
+  "az": 111.8,
+  "el": 21.7
+ },
+ "E_SW_noon": {
+  "id": "E_SW_noon",
+  "season": "пролет/есен 21.03",
+  "time": "обед",
+  "when": "2026-03-21T12:34",
+  "rot": 56.0,
+  "orient": "SW",
+  "lamps": false,
+  "view": "day",
+  "secs": {
+   "p_living": 140,
+   "p_kitchen": 133
+  },
+  "az": 179.9,
+  "el": 47.3
+ },
+ "E_SW_evening": {
+  "id": "E_SW_evening",
+  "season": "пролет/есен 21.03",
+  "time": "вечер",
+  "when": "2026-03-21T17:34",
+  "rot": 56.0,
+  "orient": "SW",
+  "lamps": false,
+  "view": "day",
+  "secs": {
+   "p_living": 125,
+   "p_kitchen": 114
+  },
+  "az": 259.7,
+  "el": 11.0
+ },
+ "E_SW_dusk": {
+  "id": "E_SW_dusk",
+  "season": "пролет/есен 21.03",
+  "time": "здрач",
+  "when": "2026-03-21T18:59",
+  "rot": 56.0,
+  "orient": "SW",
+  "lamps": true,
+  "view": "dusk",
+  "secs": {
+   "p_living": 116,
+   "p_kitchen": 112
+  },
+  "az": 274.2,
+  "el": -4.5
+ },
+ "W_SW_morning": {
+  "id": "W_SW_morning",
+  "season": "зима 21.12",
+  "time": "сутрин",
+  "when": "2026-12-21T10:00",
+  "rot": 56.0,
+  "orient": "SW",
+  "lamps": false,
+  "view": "day",
+  "secs": {
+   "p_living": 125,
+   "p_kitchen": 117
+  },
+  "az": 145.8,
+  "el": 16.1
+ },
+ "W_SW_noon": {
+  "id": "W_SW_noon",
+  "season": "зима 21.12",
+  "time": "обед",
+  "when": "2026-12-21T12:24",
+  "rot": 56.0,
+  "orient": "SW",
+  "lamps": false,
+  "view": "day",
+  "secs": {
+   "p_living": 132,
+   "p_kitchen": 128
+  },
+  "az": 179.9,
+  "el": 23.9
+ },
+ "W_SW_evening": {
+  "id": "W_SW_evening",
+  "season": "зима 21.12",
+  "time": "вечер",
+  "when": "2026-12-21T15:50",
+  "rot": 56.0,
+  "orient": "SW",
+  "lamps": false,
+  "view": "day",
+  "secs": {
+   "p_living": 117,
+   "p_kitchen": 105
+  },
+  "az": 226.5,
+  "el": 8.7
+ },
+ "W_SW_dusk": {
+  "id": "W_SW_dusk",
+  "season": "зима 21.12",
+  "time": "здрач",
+  "when": "2026-12-21T17:15",
+  "rot": 56.0,
+  "orient": "SW",
+  "lamps": true,
+  "view": "dusk",
+  "secs": {
+   "p_living": 114,
+   "p_kitchen": 111
+  },
+  "az": 241.4,
+  "el": -3.9
+ },
+ "E_E_morning": {
+  "id": "E_E_morning",
+  "season": "пролет/есен 21.03",
+  "time": "сутрин",
+  "when": "2026-03-21T08:36",
+  "rot": 270.0,
+  "orient": "E",
+  "lamps": false,
+  "view": "day",
+  "secs": {
+   "p_living": 96,
+   "p_kitchen": 72
+  },
+  "az": 111.8,
+  "el": 21.7
+ },
+ "E_E_noon": {
+  "id": "E_E_noon",
+  "season": "пролет/есен 21.03",
+  "time": "обед",
+  "when": "2026-03-21T12:34",
+  "rot": 270.0,
+  "orient": "E",
+  "lamps": false,
+  "view": "day",
+  "secs": {
+   "p_living": 76,
+   "p_kitchen": 71
+  },
+  "az": 179.9,
+  "el": 47.3
+ },
+ "E_E_evening": {
+  "id": "E_E_evening",
+  "season": "пролет/есен 21.03",
+  "time": "вечер",
+  "when": "2026-03-21T17:34",
+  "rot": 270.0,
+  "orient": "E",
+  "lamps": false,
+  "view": "day",
+  "secs": {
+   "p_living": 66,
+   "p_kitchen": 59
+  },
+  "az": 259.7,
+  "el": 11.0
+ },
+ "E_W_morning": {
+  "id": "E_W_morning",
+  "season": "пролет/есен 21.03",
+  "time": "сутрин",
+  "when": "2026-03-21T08:36",
+  "rot": 90.0,
+  "orient": "W",
+  "lamps": false,
+  "view": "day",
+  "secs": {
+   "p_living": 92,
+   "p_kitchen": 65
+  },
+  "az": 111.8,
+  "el": 21.7
+ },
+ "S_E_morning": {
+  "id": "S_E_morning",
+  "season": "лято 21.06",
+  "time": "сутрин",
+  "when": "2026-06-21T07:54",
+  "rot": 270.0,
+  "orient": "E",
+  "lamps": false,
+  "view": "day",
+  "secs": {
+   "p_living": 78,
+   "p_kitchen": 70
+  },
+  "az": 76.3,
+  "el": 20.3
+ },
+ "S_E_noon": {
+  "id": "S_E_noon",
+  "season": "лято 21.06",
+  "time": "обед",
+  "when": "2026-06-21T13:28",
+  "rot": 270.0,
+  "orient": "E",
+  "lamps": false,
+  "view": "day",
+  "secs": {
+   "p_living": 76,
+   "p_kitchen": 70
+  },
+  "az": 180.1,
+  "el": 70.8
+ },
+ "S_E_evening": {
+  "id": "S_E_evening",
+  "season": "лято 21.06",
+  "time": "вечер",
+  "when": "2026-06-21T20:02",
+  "rot": 270.0,
+  "orient": "E",
+  "lamps": false,
+  "view": "day",
+  "secs": {
+   "p_living": 67,
+   "p_kitchen": 60
+  },
+  "az": 293.0,
+  "el": 9.8
+ },
+ "W_E_morning": {
+  "id": "W_E_morning",
+  "season": "зима 21.12",
+  "time": "сутрин",
+  "when": "2026-12-21T10:00",
+  "rot": 270.0,
+  "orient": "E",
+  "lamps": false,
+  "view": "day",
+  "secs": {
+   "p_living": 71,
+   "p_kitchen": 68
+  },
+  "az": 145.8,
+  "el": 16.1
+ },
+ "W_E_noon": {
+  "id": "W_E_noon",
+  "season": "зима 21.12",
+  "time": "обед",
+  "when": "2026-12-21T12:24",
+  "rot": 270.0,
+  "orient": "E",
+  "lamps": false,
+  "view": "day",
+  "secs": {
+   "p_living": 72,
+   "p_kitchen": 67
+  },
+  "az": 179.9,
+  "el": 23.9
+ },
+ "W_E_evening": {
+  "id": "W_E_evening",
+  "season": "зима 21.12",
+  "time": "вечер",
+  "when": "2026-12-21T15:50",
+  "rot": 270.0,
+  "orient": "E",
+  "lamps": false,
+  "view": "day",
+  "secs": {
+   "p_living": 62,
+   "p_kitchen": 57
+  },
+  "az": 226.5,
+  "el": 8.7
+ },
+ "E_W_noon": {
+  "id": "E_W_noon",
+  "season": "пролет/есен 21.03",
+  "time": "обед",
+  "when": "2026-03-21T12:34",
+  "rot": 90.0,
+  "orient": "W",
+  "lamps": false,
+  "view": "day",
+  "secs": {
+   "p_living": 79,
+   "p_kitchen": 70
+  },
+  "az": 179.9,
+  "el": 47.3
+ },
+ "E_W_evening": {
+  "id": "E_W_evening",
+  "season": "пролет/есен 21.03",
+  "time": "вечер",
+  "when": "2026-03-21T17:34",
+  "rot": 90.0,
+  "orient": "W",
+  "lamps": false,
+  "view": "day",
+  "secs": {
+   "p_living": 72,
+   "p_kitchen": 64
+  },
+  "az": 259.7,
+  "el": 11.0
+ },
+ "S_W_morning": {
+  "id": "S_W_morning",
+  "season": "лято 21.06",
+  "time": "сутрин",
+  "when": "2026-06-21T07:54",
+  "rot": 90.0,
+  "orient": "W",
+  "lamps": false,
+  "view": "day",
+  "secs": {
+   "p_living": 73,
+   "p_kitchen": 65
+  },
+  "az": 76.3,
+  "el": 20.3
+ },
+ "S_W_noon": {
+  "id": "S_W_noon",
+  "season": "лято 21.06",
+  "time": "обед",
+  "when": "2026-06-21T13:28",
+  "rot": 90.0,
+  "orient": "W",
+  "lamps": false,
+  "view": "day",
+  "secs": {
+   "p_living": 77,
+   "p_kitchen": 71
+  },
+  "az": 180.1,
+  "el": 70.8
+ },
+ "S_W_evening": {
+  "id": "S_W_evening",
+  "season": "лято 21.06",
+  "time": "вечер",
+  "when": "2026-06-21T20:02",
+  "rot": 90.0,
+  "orient": "W",
+  "lamps": false,
+  "view": "day",
+  "secs": {
+   "p_living": 73,
+   "p_kitchen": 65
+  },
+  "az": 293.0,
+  "el": 9.8
+ },
+ "W_W_morning": {
+  "id": "W_W_morning",
+  "season": "зима 21.12",
+  "time": "сутрин",
+  "when": "2026-12-21T10:00",
+  "rot": 90.0,
+  "orient": "W",
+  "lamps": false,
+  "view": "day",
+  "secs": {
+   "p_living": 73,
+   "p_kitchen": 63
+  },
+  "az": 145.8,
+  "el": 16.1
+ },
+ "W_W_noon": {
+  "id": "W_W_noon",
+  "season": "зима 21.12",
+  "time": "обед",
+  "when": "2026-12-21T12:24",
+  "rot": 90.0,
+  "orient": "W",
+  "lamps": false,
+  "view": "day",
+  "secs": {
+   "p_living": 77,
+   "p_kitchen": 70
+  },
+  "az": 179.9,
+  "el": 23.9
+ },
+ "W_W_evening": {
+  "id": "W_W_evening",
+  "season": "зима 21.12",
+  "time": "вечер",
+  "when": "2026-12-21T15:50",
+  "rot": 90.0,
+  "orient": "W",
+  "lamps": false,
+  "view": "day",
+  "secs": {
+   "p_living": 69,
+   "p_kitchen": 62
+  },
+  "az": 226.5,
+  "el": 8.7
+ },
+ "E_N_morning": {
+  "id": "E_N_morning",
+  "season": "пролет/есен 21.03",
+  "time": "сутрин",
+  "when": "2026-03-21T08:36",
+  "rot": 180.0,
+  "orient": "N",
+  "lamps": false,
+  "view": "day",
+  "secs": {
+   "p_living": 90,
+   "p_kitchen": 66
+  },
+  "az": 111.8,
+  "el": 21.7
+ },
+ "E_N_noon": {
+  "id": "E_N_noon",
+  "season": "пролет/есен 21.03",
+  "time": "обед",
+  "when": "2026-03-21T12:34",
+  "rot": 180.0,
+  "orient": "N",
+  "lamps": false,
+  "view": "day",
+  "secs": {
+   "p_living": 77,
+   "p_kitchen": 71
+  },
+  "az": 179.9,
+  "el": 47.3
+ },
+ "E_N_evening": {
+  "id": "E_N_evening",
+  "season": "пролет/есен 21.03",
+  "time": "вечер",
+  "when": "2026-03-21T17:34",
+  "rot": 180.0,
+  "orient": "N",
+  "lamps": false,
+  "view": "day",
+  "secs": {
+   "p_living": 69,
+   "p_kitchen": 63
+  },
+  "az": 259.7,
+  "el": 11.0
+ },
+ "S_N_morning": {
+  "id": "S_N_morning",
+  "season": "лято 21.06",
+  "time": "сутрин",
+  "when": "2026-06-21T07:54",
+  "rot": 180.0,
+  "orient": "N",
+  "lamps": false,
+  "view": "day",
+  "secs": {
+   "p_living": 74,
+   "p_kitchen": 70
+  },
+  "az": 76.3,
+  "el": 20.3
+ },
+ "S_N_noon": {
+  "id": "S_N_noon",
+  "season": "лято 21.06",
+  "time": "обед",
+  "when": "2026-06-21T13:28",
+  "rot": 180.0,
+  "orient": "N",
+  "lamps": false,
+  "view": "day",
+  "secs": {
+   "p_living": 78,
+   "p_kitchen": 72
+  },
+  "az": 180.1,
+  "el": 70.8
+ },
+ "S_N_evening": {
+  "id": "S_N_evening",
+  "season": "лято 21.06",
+  "time": "вечер",
+  "when": "2026-06-21T20:02",
+  "rot": 180.0,
+  "orient": "N",
+  "lamps": false,
+  "view": "day",
+  "secs": {
+   "p_living": 74,
+   "p_kitchen": 68
+  },
+  "az": 293.0,
+  "el": 9.8
+ },
+ "W_N_morning": {
+  "id": "W_N_morning",
+  "season": "зима 21.12",
+  "time": "сутрин",
+  "when": "2026-12-21T10:00",
+  "rot": 180.0,
+  "orient": "N",
+  "lamps": false,
+  "view": "day",
+  "secs": {
+   "p_living": 69,
+   "p_kitchen": 64
+  },
+  "az": 145.8,
+  "el": 16.1
+ },
+ "W_N_noon": {
+  "id": "W_N_noon",
+  "season": "зима 21.12",
+  "time": "обед",
+  "when": "2026-12-21T12:24",
+  "rot": 180.0,
+  "orient": "N",
+  "lamps": false,
+  "view": "day",
+  "secs": {
+   "p_living": 73,
+   "p_kitchen": 67
+  },
+  "az": 179.9,
+  "el": 23.9
+ },
+ "W_N_evening": {
+  "id": "W_N_evening",
+  "season": "зима 21.12",
+  "time": "вечер",
+  "when": "2026-12-21T15:50",
+  "rot": 180.0,
+  "orient": "N",
+  "lamps": false,
+  "view": "day",
+  "secs": {
+   "p_living": 65,
+   "p_kitchen": 59
+  },
+  "az": 226.5,
+  "el": 8.7
+ }
+}

@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="bg">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Cohera · Ап. А 39 · Светлина 360°</title>
+<link rel="icon" href="data:,">
+  <script type="module" crossorigin src="./assets/index-DpbM4D1D.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-D5eWPOXc.css">
+</head>
+<body>
+<div id="viewer"></div>
+
+<header id="title">
+  <b>Cohera · Ап. А 39</b>
+  <span>Светлината в дневната и кухнята</span>
+  <small class="disc only-small">Илюстративна 3D визуализация. Гледката през прозорците е по снимки с дрон на района, не е точна.</small>
+</header>
+
+<div id="label" aria-live="polite"><b></b><span></span></div>
+
+<aside id="panel" aria-label="Светлина">
+  <div id="head">
+    <div id="compassWrap"><svg id="compass" viewBox="-50 -50 100 100" aria-hidden="true"></svg></div>
+    <div id="info">
+      <b id="summary" class="only-small"></b>
+      <span><b id="infoWhen"></b> · <span id="infoSun"></span></span>
+    </div>
+    <button id="bPanel" type="button" class="only-small" aria-controls="body" aria-expanded="false" title="Сезон, час, изложение">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h10M18 7h2M4 17h4M12 17h8"/><circle cx="16" cy="7" r="2"/><circle cx="10" cy="17" r="2"/></svg>
+    </button>
+  </div>
+  <div id="body">
+    <section>
+      <h3>Сезон</h3>
+      <div class="seg c3" id="gSeason"></div>
+    </section>
+    <section>
+      <h3>Час</h3>
+      <div class="seg c4" id="gTime"></div>
+    </section>
+    <section>
+      <h3>Изложение <small>накъде гледа големият прозорец на дневната</small></h3>
+      <div class="seg c4" id="gOrient"></div>
+      <p id="note" hidden>След залез изложението не влияе — показан е здрачът с истинското изложение (ЮЗ).</p>
+    </section>
+    <p id="count"></p>
+    <p class="disc">Илюстративна 3D визуализация. Гледката през прозорците е по снимки с дрон на района, не е точна.</p>
+  </div>
+  <div id="busy"></div>
+</aside>
+
+<div id="plan">
+  <div id="planImg"><img alt="План на дневната и кухнята"><svg id="planSvg"></svg><svg id="north" viewBox="-20 -20 40 40"></svg></div>
+</div>
+
+<div id="tools">
+  <button id="bPlan" type="button" title="План">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6l6-2 6 2 6-2v14l-6 2-6-2-6 2z M9 4v14 M15 6v14"/></svg><span>План</span>
+  </button>
+  <button id="bFull" type="button" title="На цял екран">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5 M15 4h5v5 M20 15v5h-5 M9 20H4v-5"/></svg>
+  </button>
+</div>
+
+<div id="boot"><div class="spin"></div><p id="bootTxt">Зареждане…</p></div>
+</body>
+</html>
